@@ -6,8 +6,57 @@
     <description>豆瓣公开 RSS 的增量归档：仅收录启用之后的条目，去重后保留最近若干条。</description>
     <language>zh-CN</language>
     <ttl>20</ttl>
-    <lastBuildDate>Sat, 28 Nov 2026 21:32:04 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:30:56 +0800</lastBuildDate>
     <atom:link href="https://sachikoakina.github.io/douban-relay/rss-50.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>看过天使降临到了我身边！</title>
+      <link>https://movie.douban.com/subject/30249248/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/3059962997</guid>
+      <pubDate>Sun, 29 Nov 2026 16:24:45 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30249248/" title="私に天使が舞い降りた！"&gt;
+    &lt;img alt="私に天使が舞い降りた！" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2545778251.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 推荐&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过大理寺日志3</title>
+      <link>https://movie.douban.com/subject/36514822/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4974987003</guid>
+      <pubDate>Sun, 29 Nov 2026 16:23:06 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/36514822/" title="大理寺日志3"&gt;
+    &lt;img alt="大理寺日志3" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936729244.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过名侦探柯南：高速公路的堕天使</title>
+      <link>https://movie.douban.com/subject/37332150/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5000779795</guid>
+      <pubDate>Sun, 29 Nov 2026 10:53:13 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/37332150/" title="名探偵コナン ハイウェイの堕天使"&gt;
+    &lt;img alt="名探偵コナン ハイウェイの堕天使" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931453638.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 较差&lt;/p&gt;
+        &lt;p&gt;备注: 白色警用摩托"天使"对黑色"路西法"，一白一黑互为镜像，命名方式挺直白的——毕竟路西法本来也是天使嘛。
+最膈应人的是研二和松田又被拉出来消遣。这俩人都死了多久了，还非要反复挖出来当催泪弹用。结尾横沟那个公主抱，松田生前输，死后还输，真的让人不适。既然写不好感情戏，要不就别硬加。
+从翻盖手机时代到现在小兰骑上了平衡车，也算跟着时代进步了吧，柯南宇宙终于更新了一下道具库。
+言归正传，这集剧场版剧情比较简单，犯人很好猜。毛利小五郎在M28刚高光了一把，这回又回去打酱油，连世良都沦为工具人。高潮彩虹大桥摩托撞直升机、柯南一脚踢穿舱门，真全靠"柯学"撑着，路人看了直接出戏。小兰又被带走、世良扛近身战、灰原做技术支援——这简直就是典型的剧场版公式，完全是不带脑子的套路往上套，能不能有点新意啊。&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
     <item>
       <title>看过赛罗奥特曼宇宙跃升～集结吧！光之勇者们～</title>
       <link>https://movie.douban.com/subject/38593097/</link>
@@ -720,50 +769,6 @@
     &lt;img alt="狐妖小红娘 黄风岭篇" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2934059551.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;
         &lt;p&gt;推荐: 还行&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过芬奇</title>
-      <link>https://movie.douban.com/subject/26897885/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/3758389104</guid>
-      <pubDate>Sun, 25 Oct 2026 15:39:07 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/26897885/" title="Finch"&gt;
-    &lt;img alt="Finch" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2721066869.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 推荐&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>读过绍宋</title>
-      <link>https://book.douban.com/subject/36955267/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4971538706</guid>
-      <pubDate>Thu, 22 Oct 2026 10:30:16 +0800</pubDate>
-      <category>book</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">读过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://book.douban.com/subject/36955267/" title="绍宋"&gt;
-    &lt;img alt="绍宋" src="https://img3.doubanio.com/view/subject/s/public/s34918397.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 推荐&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>想看生化危机：爆发夜</title>
-      <link>https://movie.douban.com/subject/37068446/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4969486924</guid>
-      <pubDate>Mon, 19 Oct 2026 13:59:39 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">想看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/37068446/" title="Resident Evil"&gt;
-    &lt;img alt="Resident Evil" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936442661.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
     &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
     </item>
   </channel>
