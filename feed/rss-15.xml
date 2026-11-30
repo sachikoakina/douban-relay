@@ -6,8 +6,52 @@
     <description>豆瓣公开 RSS 的增量归档：仅收录启用之后的条目，去重后保留最近若干条。</description>
     <language>zh-CN</language>
     <ttl>20</ttl>
-    <lastBuildDate>Sun, 29 Nov 2026 18:30:56 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:54:41 +0800</lastBuildDate>
     <atom:link href="https://sachikoakina.github.io/douban-relay/rss-15.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>看过天使降临到了我身边！ OVA</title>
+      <link>https://movie.douban.com/subject/33438459/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5001816936</guid>
+      <pubDate>Mon, 30 Nov 2026 14:14:21 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/33438459/" title="私に天使が舞い降りた！ OVA"&gt;
+    &lt;img alt="私に天使が舞い降りた！ OVA" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2557661091.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看悠哉日常大王 OAD3：努力参加了社团活动</title>
+      <link>https://movie.douban.com/subject/35633545/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5001816619</guid>
+      <pubDate>Mon, 30 Nov 2026 14:13:52 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/35633545/" title="のんのんびより のんすとっぷ OAD"&gt;
+    &lt;img alt="のんのんびより のんすとっぷ OAD" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2873791112.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过天使降临到我身边：珍贵的朋友</title>
+      <link>https://movie.douban.com/subject/35265438/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5001680243</guid>
+      <pubDate>Mon, 30 Nov 2026 10:15:59 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/35265438/" title="私に天使が舞い降りた！プレシャス・フレンズ"&gt;
+    &lt;img alt="私に天使が舞い降りた！プレシャス・フレンズ" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2874423776.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
     <item>
       <title>看过天使降临到了我身边！</title>
       <link>https://movie.douban.com/subject/30249248/</link>
@@ -186,53 +230,6 @@
     &lt;td&gt;
         &lt;p&gt;推荐: 推荐&lt;/p&gt;
         &lt;p&gt;备注: 以为是boss直聘，结果是对抗路相遇，朱瞻基和吴定缘的相遇属实没料到，大结果×大后果√&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过约定的梦幻岛</title>
-      <link>https://movie.douban.com/subject/30206430/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/2877488845</guid>
-      <pubDate>Sun, 22 Nov 2026 08:29:33 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30206430/" title="約束のネバーランド"&gt;
-    &lt;img alt="約束のネバーランド" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2602324326.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 推荐&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>想看横道世之介</title>
-      <link>https://movie.douban.com/subject/10484041/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4994806271</guid>
-      <pubDate>Sun, 22 Nov 2026 00:21:35 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">想看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/10484041/" title="横道世之介"&gt;
-    &lt;img alt="横道世之介" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2021127692.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过名侦探柯南：大怪兽哥美拉VS假面超人</title>
-      <link>https://movie.douban.com/subject/34937909/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4994406576</guid>
-      <pubDate>Sat, 21 Nov 2026 17:34:28 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/34937909/" title="名探偵コナン 大怪獣ゴメラVS仮面ヤイバー"&gt;
-    &lt;img alt="名探偵コナン 大怪獣ゴメラVS仮面ヤイバー" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2579700044.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-        &lt;p&gt;备注: TV原创特别篇（TV965–968 / 拆分版1022–1025，序·破·急·结），大仓崇裕编剧，山本泰一郎执导。
-主要看点在于彩蛋：哥美拉neta哥斯拉，假面超人neta假面骑士，和叶狂热迷妹，平次被迫演戏累趴桌，灰原自嘲"从搭档降格跑腿妹"。最后和叶小兰拆炸弹那段，明显致敬《引爆摩天楼》新兰隔墙剪蓝线，换成平和手机指导。
-本质是柯南×特摄的联动恶搞，不算是正经剧场版。整体算2020年柯南原创里排面最豪华的一档。对于特摄厨和平和党友好，推理党别较真就行。整体上达到"新年特别篇"的水准了，值得一看。&lt;/p&gt;
     &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
     </item>
   </channel>

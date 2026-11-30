@@ -6,8 +6,52 @@
     <description>豆瓣公开 RSS 的增量归档：仅收录启用之后的条目，去重后保留最近若干条。</description>
     <language>zh-CN</language>
     <ttl>20</ttl>
-    <lastBuildDate>Sun, 29 Nov 2026 18:30:56 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:54:41 +0800</lastBuildDate>
     <atom:link href="https://sachikoakina.github.io/douban-relay/rss-50.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>看过天使降临到了我身边！ OVA</title>
+      <link>https://movie.douban.com/subject/33438459/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5001816936</guid>
+      <pubDate>Mon, 30 Nov 2026 14:14:21 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/33438459/" title="私に天使が舞い降りた！ OVA"&gt;
+    &lt;img alt="私に天使が舞い降りた！ OVA" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2557661091.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看悠哉日常大王 OAD3：努力参加了社团活动</title>
+      <link>https://movie.douban.com/subject/35633545/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5001816619</guid>
+      <pubDate>Mon, 30 Nov 2026 14:13:52 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/35633545/" title="のんのんびより のんすとっぷ OAD"&gt;
+    &lt;img alt="のんのんびより のんすとっぷ OAD" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2873791112.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过天使降临到我身边：珍贵的朋友</title>
+      <link>https://movie.douban.com/subject/35265438/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5001680243</guid>
+      <pubDate>Mon, 30 Nov 2026 10:15:59 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/35265438/" title="私に天使が舞い降りた！プレシャス・フレンズ"&gt;
+    &lt;img alt="私に天使が舞い降りた！プレシャス・フレンズ" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2874423776.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
     <item>
       <title>看过天使降临到了我身边！</title>
       <link>https://movie.douban.com/subject/30249248/</link>
@@ -725,50 +769,6 @@
     &lt;img alt="進擊的巨人 26" src="https://img3.doubanio.com/view/subject/s/public/s29924192.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;
         &lt;p&gt;推荐: 推荐&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过时光代理人 第三季</title>
-      <link>https://movie.douban.com/subject/37192944/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4828629116</guid>
-      <pubDate>Mon, 26 Oct 2026 13:33:49 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/37192944/" title="时光代理人 第三季"&gt;
-    &lt;img alt="时光代理人 第三季" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934938769.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>在看大理寺日志3</title>
-      <link>https://movie.douban.com/subject/36514822/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4974987003</guid>
-      <pubDate>Mon, 26 Oct 2026 13:32:28 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">在看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/36514822/" title="大理寺日志3"&gt;
-    &lt;img alt="大理寺日志3" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936729244.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过狐妖小红娘 黄风岭篇</title>
-      <link>https://movie.douban.com/subject/36994883/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4974944930</guid>
-      <pubDate>Mon, 26 Oct 2026 12:21:35 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/36994883/" title="狐妖小红娘 黄风岭篇"&gt;
-    &lt;img alt="狐妖小红娘 黄风岭篇" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2934059551.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
     &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
     </item>
   </channel>
