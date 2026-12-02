@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "key": "9db72f7948d1e7b6eba9",
+   "guid": "https://www.douban.com/people/201878529/interests/2913586197",
+   "cat": "movie",
+   "status": "看过",
+   "title": "看过黄金小子",
+   "link": "https://movie.douban.com/subject/1971681/",
+   "published": "2026-12-02T06:39:38Z",
+   "updated": "2026-12-02T06:39:38Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/1971681/\" title=\"GOLDEN BOY ゴールデンボーイ さすらいのお勉強野郎\">\n    <img alt=\"GOLDEN BOY ゴールデンボーイ さすらいのお勉強野郎\" src=\"https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2157884715.jpg\" /></a></td>\n    <td>\n        <p>推荐: 力荐</p>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
    "key": "7af2bac9e62725e12a16",
    "guid": "https://www.douban.com/people/201878529/interests/5002756305",
    "cat": "movie",
