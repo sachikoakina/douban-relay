@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "key": "a6410fe3035ad225c4bc",
+   "guid": "https://www.douban.com/people/201878529/interests/5004222624",
+   "cat": "movie",
+   "status": "在看",
+   "title": "在看奇巧计程车",
+   "link": "https://movie.douban.com/subject/35332568/",
+   "published": "2026-12-03T00:27:40Z",
+   "updated": "2026-12-03T00:27:40Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/35332568/\" title=\"オッドタクシー\">\n    <img alt=\"オッドタクシー\" src=\"https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2631090442.jpg\" /></a></td>\n    <td>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "aa8e4198b47f02018cfb",
+   "guid": "https://www.douban.com/people/201878529/interests/5004222562",
+   "cat": "movie",
+   "status": "在看",
+   "title": "在看高分少女 第二季",
+   "link": "https://movie.douban.com/subject/33218376/",
+   "published": "2026-12-03T00:27:21Z",
+   "updated": "2026-12-03T00:27:21Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/33218376/\" title=\"ハイスコアガールⅡ\">\n    <img alt=\"ハイスコアガールⅡ\" src=\"https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2568131686.jpg\" /></a></td>\n    <td>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "0f7b12d8c43e2bd17337",
+   "guid": "https://www.douban.com/people/201878529/interests/5004222539",
+   "cat": "movie",
+   "status": "在看",
+   "title": "在看高分少女",
+   "link": "https://movie.douban.com/subject/25798217/",
+   "published": "2026-12-03T00:27:16Z",
+   "updated": "2026-12-03T00:27:16Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/25798217/\" title=\"ハイスコアガール\">\n    <img alt=\"ハイスコアガール\" src=\"https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2517144670.jpg\" /></a></td>\n    <td>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
    "key": "9db72f7948d1e7b6eba9",
    "guid": "https://www.douban.com/people/201878529/interests/2913586197",
    "cat": "movie",

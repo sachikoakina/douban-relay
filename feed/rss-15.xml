@@ -6,8 +6,50 @@
     <description>豆瓣公开 RSS 的增量归档：仅收录启用之后的条目，去重后保留最近若干条。</description>
     <language>zh-CN</language>
     <ttl>20</ttl>
-    <lastBuildDate>Wed, 02 Dec 2026 17:58:24 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:21:45 +0800</lastBuildDate>
     <atom:link href="https://sachikoakina.github.io/douban-relay/rss-15.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>在看奇巧计程车</title>
+      <link>https://movie.douban.com/subject/35332568/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5004222624</guid>
+      <pubDate>Thu, 03 Dec 2026 08:27:40 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">在看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/35332568/" title="オッドタクシー"&gt;
+    &lt;img alt="オッドタクシー" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2631090442.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>在看高分少女 第二季</title>
+      <link>https://movie.douban.com/subject/33218376/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5004222562</guid>
+      <pubDate>Thu, 03 Dec 2026 08:27:21 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">在看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/33218376/" title="ハイスコアガールⅡ"&gt;
+    &lt;img alt="ハイスコアガールⅡ" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2568131686.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>在看高分少女</title>
+      <link>https://movie.douban.com/subject/25798217/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5004222539</guid>
+      <pubDate>Thu, 03 Dec 2026 08:27:16 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">在看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/25798217/" title="ハイスコアガール"&gt;
+    &lt;img alt="ハイスコアガール" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2517144670.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
     <item>
       <title>看过黄金小子</title>
       <link>https://movie.douban.com/subject/1971681/</link>
@@ -188,48 +230,6 @@
     &lt;img alt="約束のネバーランド Season 2" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2919211057.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;
         &lt;p&gt;推荐: 较差&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>在看致不灭的你 第三季</title>
-      <link>https://movie.douban.com/subject/36309067/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/3754189381</guid>
-      <pubDate>Mon, 23 Nov 2026 22:21:16 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">在看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/36309067/" title="不滅のあなたへ Season 3"&gt;
-    &lt;img alt="不滅のあなたへ Season 3" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2920467312.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>在看AD特警</title>
-      <link>https://movie.douban.com/subject/3233127/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4040831267</guid>
-      <pubDate>Mon, 23 Nov 2026 22:21:03 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">在看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/3233127/" title="AD.POLICE"&gt;
-    &lt;img alt="AD.POLICE" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2637463066.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>在看梦境制片厂</title>
-      <link>https://movie.douban.com/subject/36937391/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4901661406</guid>
-      <pubDate>Mon, 23 Nov 2026 22:20:51 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">在看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/36937391/" title="Dream Productions"&gt;
-    &lt;img alt="Dream Productions" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2915568509.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
     &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
     </item>
   </channel>
