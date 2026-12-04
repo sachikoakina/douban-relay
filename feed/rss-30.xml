@@ -6,8 +6,134 @@
     <description>豆瓣公开 RSS 的增量归档：仅收录启用之后的条目，去重后保留最近若干条。</description>
     <language>zh-CN</language>
     <ttl>20</ttl>
-    <lastBuildDate>Thu, 03 Dec 2026 20:21:45 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:07:52 +0800</lastBuildDate>
     <atom:link href="https://sachikoakina.github.io/douban-relay/rss-30.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>想看里约大冒险</title>
+      <link>https://movie.douban.com/subject/3731581/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005038339</guid>
+      <pubDate>Fri, 04 Dec 2026 11:14:35 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/3731581/" title="Rio"&gt;
+    &lt;img alt="Rio" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2170811687.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看王牌特工：特工学院</title>
+      <link>https://movie.douban.com/subject/24405378/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005038268</guid>
+      <pubDate>Fri, 04 Dec 2026 11:14:27 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/24405378/" title="Kingsman: The Secret Service"&gt;
+    &lt;img alt="Kingsman: The Secret Service" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2218945060.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看我的邻居山田君</title>
+      <link>https://movie.douban.com/subject/1417728/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005037252</guid>
+      <pubDate>Fri, 04 Dec 2026 11:12:58 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/1417728/" title="ホーホケキョとなりの山田くん"&gt;
+    &lt;img alt="ホーホケキョとなりの山田くん" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p462372509.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看勇敢传说</title>
+      <link>https://movie.douban.com/subject/3036473/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005037050</guid>
+      <pubDate>Fri, 04 Dec 2026 11:12:42 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/3036473/" title="Brave"&gt;
+    &lt;img alt="Brave" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p1597593082.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看超人总动员</title>
+      <link>https://movie.douban.com/subject/1291577/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005036813</guid>
+      <pubDate>Fri, 04 Dec 2026 11:12:23 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/1291577/" title="The Incredibles"&gt;
+    &lt;img alt="The Incredibles" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2167017148.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看超人总动员2</title>
+      <link>https://movie.douban.com/subject/25849049/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005036384</guid>
+      <pubDate>Fri, 04 Dec 2026 11:11:45 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/25849049/" title="Incredibles 2"&gt;
+    &lt;img alt="Incredibles 2" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2262946373.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看狮子王</title>
+      <link>https://movie.douban.com/subject/26884354/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005036182</guid>
+      <pubDate>Fri, 04 Dec 2026 11:11:27 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/26884354/" title="The Lion King"&gt;
+    &lt;img alt="The Lion King" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2549283092.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看盗梦特攻队</title>
+      <link>https://movie.douban.com/subject/30272143/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005036068</guid>
+      <pubDate>Fri, 04 Dec 2026 11:11:17 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30272143/" title="Ruben Brandt, a gyüjtö"&gt;
+    &lt;img alt="Ruben Brandt, a gyüjtö" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2574224336.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看名侦探柯南 灼热的银河铁道</title>
+      <link>https://movie.douban.com/subject/35918598/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005033810</guid>
+      <pubDate>Fri, 04 Dec 2026 11:07:22 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/35918598/" title="名探偵コナン 灼熱の銀河鉄道"&gt;
+    &lt;img alt="名探偵コナン 灼熱の銀河鉄道" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2873971672.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
     <item>
       <title>在看奇巧计程车</title>
       <link>https://movie.douban.com/subject/35332568/</link>
@@ -316,150 +442,6 @@
     &lt;td&gt;
         &lt;p&gt;推荐: 推荐&lt;/p&gt;
         &lt;p&gt;备注: 以为是boss直聘，结果是对抗路相遇，朱瞻基和吴定缘的相遇属实没料到，大结果×大后果√&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过约定的梦幻岛</title>
-      <link>https://movie.douban.com/subject/30206430/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/2877488845</guid>
-      <pubDate>Sun, 22 Nov 2026 08:29:33 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30206430/" title="約束のネバーランド"&gt;
-    &lt;img alt="約束のネバーランド" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2602324326.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 推荐&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>想看横道世之介</title>
-      <link>https://movie.douban.com/subject/10484041/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4994806271</guid>
-      <pubDate>Sun, 22 Nov 2026 00:21:35 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">想看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/10484041/" title="横道世之介"&gt;
-    &lt;img alt="横道世之介" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2021127692.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过名侦探柯南：大怪兽哥美拉VS假面超人</title>
-      <link>https://movie.douban.com/subject/34937909/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4994406576</guid>
-      <pubDate>Sat, 21 Nov 2026 17:34:28 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/34937909/" title="名探偵コナン 大怪獣ゴメラVS仮面ヤイバー"&gt;
-    &lt;img alt="名探偵コナン 大怪獣ゴメラVS仮面ヤイバー" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2579700044.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-        &lt;p&gt;备注: TV原创特别篇（TV965–968 / 拆分版1022–1025，序·破·急·结），大仓崇裕编剧，山本泰一郎执导。
-主要看点在于彩蛋：哥美拉neta哥斯拉，假面超人neta假面骑士，和叶狂热迷妹，平次被迫演戏累趴桌，灰原自嘲"从搭档降格跑腿妹"。最后和叶小兰拆炸弹那段，明显致敬《引爆摩天楼》新兰隔墙剪蓝线，换成平和手机指导。
-本质是柯南×特摄的联动恶搞，不算是正经剧场版。整体算2020年柯南原创里排面最豪华的一档。对于特摄厨和平和党友好，推理党别较真就行。整体上达到"新年特别篇"的水准了，值得一看。&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过小黄人童子军</title>
-      <link>https://movie.douban.com/subject/34962387/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4993201527</guid>
-      <pubDate>Thu, 19 Nov 2026 23:29:27 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/34962387/" title="Minion Scouts"&gt;
-    &lt;img alt="Minion Scouts" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2595008999.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 推荐&lt;/p&gt;
-        &lt;p&gt;备注: 小黄人童子军炸水坝，最后还生猛的驯服了熊&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过超级马力欧银河大电影</title>
-      <link>https://movie.douban.com/subject/36806351/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4993144051</guid>
-      <pubDate>Thu, 19 Nov 2026 22:24:17 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/36806351/" title="The Super Mario Galaxy Movie"&gt;
-    &lt;img alt="The Super Mario Galaxy Movie" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930472372.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 推荐&lt;/p&gt;
-        &lt;p&gt;备注: 舞台从蘑菇王国拉到银河，视觉是真舍得砸钱——重力星球、熔岩关、8位像素突然切3D，耀西破壳、星际火狐串场，老玩家看彩蛋能笑出声。
-但剧情还是老一套。酷霸Jr.绑罗莎塔、兄弟俩跑图打怪、碧姬和罗莎塔突然是失散姐妹，剧情全在“下一个星球打一场”，角色没成长，酷霸父子那点悔意刚冒头就被反水秒了，姐妹重逢也没铺垫。
-总结来说就是粉丝特供的银河派对，普通观众看就是彩蛋PPT。&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过怪物事变</title>
-      <link>https://movie.douban.com/subject/34936377/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/3062942282</guid>
-      <pubDate>Thu, 19 Nov 2026 22:17:33 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/34936377/" title="怪物事変"&gt;
-    &lt;img alt="怪物事変" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2612327132.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-        &lt;p&gt;备注: 画风看着还行就看完了。故事大概是狸猫隐神开了间事务所，带着夏羽、织、晶、野火丸几个半妖小孩接委托，靠单元回慢慢推主线。夏羽是尸鬼混血，没痛觉、能再生，前期麻木得像块石头，被村里当怪物养大，这种三无性格还挺好玩；织傲娇带刺，晶那真是画女硬说男，野火丸狐狸嘴欠。
-前几集节奏温吞，织妈那条线一出来直接恶心：被叔叔当实验品逼着和各种东西杂交，生出一堆喊"织，我爱你"的畸形弟妹，冲击力拉满但也膈应人。更离谱的是晶的哥哥又来一遍同样的套路——作者是不是对"性压榨"这个母题情有独钟啊，重复用真的审美疲劳，纯恶心了。
-唯一让我觉得有意思的是狐狸绀和夏羽的关系。俩人完全不知道爱是什么，凑不出一个心眼子。但照现在的发展，狐狸绀迟早会背叛夏羽。整体还算可以，但作者那点恶趣味真的该收一收了。&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过自然的力量</title>
-      <link>https://movie.douban.com/subject/26474262/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4993081318</guid>
-      <pubDate>Thu, 19 Nov 2026 21:06:53 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/26474262/" title="Forces of Nature"&gt;
-    &lt;img alt="Forces of Nature" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2524956428.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过香肠</title>
-      <link>https://movie.douban.com/subject/26910847/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4993078399</guid>
-      <pubDate>Thu, 19 Nov 2026 21:02:32 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/26910847/" title="Weenie"&gt;
-    &lt;img alt="Weenie" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2424729558.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过凯尔的秘密生活</title>
-      <link>https://movie.douban.com/subject/27166021/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4993071826</guid>
-      <pubDate>Thu, 19 Nov 2026 20:53:44 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/27166021/" title="The Secret Life of Kyle"&gt;
-    &lt;img alt="The Secret Life of Kyle" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2506314661.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 推荐&lt;/p&gt;
     &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
     </item>
   </channel>
