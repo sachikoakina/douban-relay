@@ -6,8 +6,83 @@
     <description>豆瓣公开 RSS 的增量归档：仅收录启用之后的条目，去重后保留最近若干条。</description>
     <language>zh-CN</language>
     <ttl>20</ttl>
-    <lastBuildDate>Fri, 04 Dec 2026 16:07:52 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:59:21 +0800</lastBuildDate>
     <atom:link href="https://sachikoakina.github.io/douban-relay/rss-15.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>看过名侦探柯南：30号杀人事件</title>
+      <link>https://movie.douban.com/subject/38187737/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005898015</guid>
+      <pubDate>Sat, 05 Dec 2026 11:44:40 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/38187737/" title="名探偵コナン 30号殺人事件"&gt;
+    &lt;img alt="名探偵コナン 30号殺人事件" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935545017.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过汤摇庄的幽奈同学 OAD</title>
+      <link>https://movie.douban.com/subject/30267320/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005875272</guid>
+      <pubDate>Sat, 05 Dec 2026 11:04:53 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30267320/" title="ゆらぎ荘の幽奈さん OAD"&gt;
+    &lt;img alt="ゆらぎ荘の幽奈さん OAD" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2527477383.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过汤摇庄的幽奈同学</title>
+      <link>https://movie.douban.com/subject/27186656/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005874222</guid>
+      <pubDate>Sat, 05 Dec 2026 11:02:53 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/27186656/" title="ゆらぎ荘の幽奈さん"&gt;
+    &lt;img alt="ゆらぎ荘の幽奈さん" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2527101940.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 推荐&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过摇曳露营△ 特典</title>
+      <link>https://movie.douban.com/subject/30252399/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005870146</guid>
+      <pubDate>Sat, 05 Dec 2026 10:54:48 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30252399/" title="ゆるキャン△ 特典"&gt;
+    &lt;img alt="ゆるキャン△ 特典" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2525571241.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 力荐&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过摇曳露营△</title>
+      <link>https://movie.douban.com/subject/27077082/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/3817839865</guid>
+      <pubDate>Sat, 05 Dec 2026 10:53:23 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/27077082/" title="ゆるキャン△"&gt;
+    &lt;img alt="ゆるキャン△" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2508739716.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 力荐&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
     <item>
       <title>想看里约大冒险</title>
       <link>https://movie.douban.com/subject/3731581/</link>
@@ -145,78 +220,6 @@
       <description>&lt;table&gt;&lt;tr&gt;
     &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/35332568/" title="オッドタクシー"&gt;
     &lt;img alt="オッドタクシー" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2631090442.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>在看高分少女 第二季</title>
-      <link>https://movie.douban.com/subject/33218376/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5004222562</guid>
-      <pubDate>Thu, 03 Dec 2026 08:27:21 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">在看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/33218376/" title="ハイスコアガールⅡ"&gt;
-    &lt;img alt="ハイスコアガールⅡ" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2568131686.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>在看高分少女</title>
-      <link>https://movie.douban.com/subject/25798217/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5004222539</guid>
-      <pubDate>Thu, 03 Dec 2026 08:27:16 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">在看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/25798217/" title="ハイスコアガール"&gt;
-    &lt;img alt="ハイスコアガール" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2517144670.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过黄金小子</title>
-      <link>https://movie.douban.com/subject/1971681/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/2913586197</guid>
-      <pubDate>Wed, 02 Dec 2026 14:39:38 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/1971681/" title="GOLDEN BOY ゴールデンボーイ さすらいのお勉強野郎"&gt;
-    &lt;img alt="GOLDEN BOY ゴールデンボーイ さすらいのお勉強野郎" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2157884715.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 力荐&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过宝石之国</title>
-      <link>https://movie.douban.com/subject/27047873/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5002756305</guid>
-      <pubDate>Tue, 01 Dec 2026 14:38:57 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/27047873/" title="宝石の国"&gt;
-    &lt;img alt="宝石の国" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2502431787.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 力荐&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>想看疯狂约会美丽都</title>
-      <link>https://movie.douban.com/subject/1291565/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5002589574</guid>
-      <pubDate>Tue, 01 Dec 2026 11:15:27 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">想看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/1291565/" title="Les triplettes de Belleville"&gt;
-    &lt;img alt="Les triplettes de Belleville" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2333703827.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;
     &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
     </item>

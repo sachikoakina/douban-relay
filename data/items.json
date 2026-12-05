@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "key": "ad08f8bdeee09a46e76e",
+   "guid": "https://www.douban.com/people/201878529/interests/5005898015",
+   "cat": "movie",
+   "status": "看过",
+   "title": "看过名侦探柯南：30号杀人事件",
+   "link": "https://movie.douban.com/subject/38187737/",
+   "published": "2026-12-05T03:44:40Z",
+   "updated": "2026-12-05T03:44:40Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/38187737/\" title=\"名探偵コナン 30号殺人事件\">\n    <img alt=\"名探偵コナン 30号殺人事件\" src=\"https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935545017.jpg\" /></a></td>\n    <td>\n        <p>推荐: 还行</p>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "8162ac1c502bc5b6f4a3",
+   "guid": "https://www.douban.com/people/201878529/interests/5005875272",
+   "cat": "movie",
+   "status": "看过",
+   "title": "看过汤摇庄的幽奈同学 OAD",
+   "link": "https://movie.douban.com/subject/30267320/",
+   "published": "2026-12-05T03:04:53Z",
+   "updated": "2026-12-05T03:04:53Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/30267320/\" title=\"ゆらぎ荘の幽奈さん OAD\">\n    <img alt=\"ゆらぎ荘の幽奈さん OAD\" src=\"https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2527477383.jpg\" /></a></td>\n    <td>\n        <p>推荐: 还行</p>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "9a43f65b4e28971703a3",
+   "guid": "https://www.douban.com/people/201878529/interests/5005874222",
+   "cat": "movie",
+   "status": "看过",
+   "title": "看过汤摇庄的幽奈同学",
+   "link": "https://movie.douban.com/subject/27186656/",
+   "published": "2026-12-05T03:02:53Z",
+   "updated": "2026-12-05T03:02:53Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/27186656/\" title=\"ゆらぎ荘の幽奈さん\">\n    <img alt=\"ゆらぎ荘の幽奈さん\" src=\"https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2527101940.jpg\" /></a></td>\n    <td>\n        <p>推荐: 推荐</p>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "6d96b24ec1c9245dd4b6",
+   "guid": "https://www.douban.com/people/201878529/interests/5005870146",
+   "cat": "movie",
+   "status": "看过",
+   "title": "看过摇曳露营△ 特典",
+   "link": "https://movie.douban.com/subject/30252399/",
+   "published": "2026-12-05T02:54:48Z",
+   "updated": "2026-12-05T02:54:48Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/30252399/\" title=\"ゆるキャン△ 特典\">\n    <img alt=\"ゆるキャン△ 特典\" src=\"https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2525571241.jpg\" /></a></td>\n    <td>\n        <p>推荐: 力荐</p>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "c31c20cbcf54743342b4",
+   "guid": "https://www.douban.com/people/201878529/interests/3817839865",
+   "cat": "movie",
+   "status": "看过",
+   "title": "看过摇曳露营△",
+   "link": "https://movie.douban.com/subject/27077082/",
+   "published": "2026-12-05T02:53:23Z",
+   "updated": "2026-12-05T02:53:23Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/27077082/\" title=\"ゆるキャン△\">\n    <img alt=\"ゆるキャン△\" src=\"https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2508739716.jpg\" /></a></td>\n    <td>\n        <p>推荐: 力荐</p>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
    "key": "900d230526f3bb8700bb",
    "guid": "https://www.douban.com/people/201878529/interests/5005038339",
    "cat": "movie",

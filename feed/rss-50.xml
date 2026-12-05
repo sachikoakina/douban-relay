@@ -6,8 +6,83 @@
     <description>豆瓣公开 RSS 的增量归档：仅收录启用之后的条目，去重后保留最近若干条。</description>
     <language>zh-CN</language>
     <ttl>20</ttl>
-    <lastBuildDate>Fri, 04 Dec 2026 16:07:52 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:59:21 +0800</lastBuildDate>
     <atom:link href="https://sachikoakina.github.io/douban-relay/rss-50.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>看过名侦探柯南：30号杀人事件</title>
+      <link>https://movie.douban.com/subject/38187737/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005898015</guid>
+      <pubDate>Sat, 05 Dec 2026 11:44:40 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/38187737/" title="名探偵コナン 30号殺人事件"&gt;
+    &lt;img alt="名探偵コナン 30号殺人事件" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935545017.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过汤摇庄的幽奈同学 OAD</title>
+      <link>https://movie.douban.com/subject/30267320/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005875272</guid>
+      <pubDate>Sat, 05 Dec 2026 11:04:53 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30267320/" title="ゆらぎ荘の幽奈さん OAD"&gt;
+    &lt;img alt="ゆらぎ荘の幽奈さん OAD" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2527477383.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过汤摇庄的幽奈同学</title>
+      <link>https://movie.douban.com/subject/27186656/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005874222</guid>
+      <pubDate>Sat, 05 Dec 2026 11:02:53 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/27186656/" title="ゆらぎ荘の幽奈さん"&gt;
+    &lt;img alt="ゆらぎ荘の幽奈さん" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2527101940.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 推荐&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过摇曳露营△ 特典</title>
+      <link>https://movie.douban.com/subject/30252399/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005870146</guid>
+      <pubDate>Sat, 05 Dec 2026 10:54:48 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30252399/" title="ゆるキャン△ 特典"&gt;
+    &lt;img alt="ゆるキャン△ 特典" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2525571241.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 力荐&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过摇曳露营△</title>
+      <link>https://movie.douban.com/subject/27077082/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/3817839865</guid>
+      <pubDate>Sat, 05 Dec 2026 10:53:23 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/27077082/" title="ゆるキャン△"&gt;
+    &lt;img alt="ゆるキャン△" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2508739716.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 力荐&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
     <item>
       <title>想看里约大冒险</title>
       <link>https://movie.douban.com/subject/3731581/</link>
@@ -677,82 +752,6 @@
     &lt;td&gt;
         &lt;p&gt;推荐: 还行&lt;/p&gt;
         &lt;p&gt;备注: 20年后的剧场版能出已经实属难得了，再加上原班人马出演，盐谷瞬、长泽奈央、山本康平、白川裕二郎、姜雄——全员回来，一人分饰现代和江户先祖两角。七海（长泽奈央）真的没什么变化，状态好得离谱；其他几位明显老了，动作戏还是亲自上，但这些已经完全不能说其他的了，已经不能奢望太多了。情怀分拉满，其他就一般般了。&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过忍风战队破里剑者</title>
-      <link>https://movie.douban.com/subject/3828055/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4991161863</guid>
-      <pubDate>Tue, 17 Nov 2026 11:43:12 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/3828055/" title="忍風戦隊ハリケンジャー"&gt;
-    &lt;img alt="忍風戦隊ハリケンジャー" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2218867728.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 力荐&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过驯龙高手：归家</title>
-      <link>https://movie.douban.com/subject/34857400/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4990561016</guid>
-      <pubDate>Mon, 16 Nov 2026 16:10:27 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/34857400/" title="How to Train Your Dragon: Homecoming"&gt;
-    &lt;img alt="How to Train Your Dragon: Homecoming" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2571521788.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 推荐&lt;/p&gt;
-        &lt;p&gt;备注: 小嗝嗝当爸了，孩子没见过龙，只从旧书里读到“怪物”。他干脆搭了台戏，把当年怎么认识没牙仔、怎么和龙和解，演给全村看。与此同时，没牙仔也在远方想念他，小龙崽偷跑去了伯克。重头在于“怎么把记忆传下去”。虽然小嗝嗝与夜煞不在一起了，但情谊还在；双方惦记本身就足够了，看后面，人与龙的故事还在延续。&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过水漫金山</title>
-      <link>https://movie.douban.com/subject/10561951/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4987801073</guid>
-      <pubDate>Thu, 12 Nov 2026 23:33:36 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/10561951/" title="水漫金山"&gt;
-    &lt;img alt="水漫金山" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2552084978.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 推荐&lt;/p&gt;
-        &lt;p&gt;备注: 动画版白娘子，水漫金山那几集现在还有印象，画风很传统但讲得认真。童年对这段爱情最早的印象来源之一。&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>想看官能教室：爱的技巧</title>
-      <link>https://movie.douban.com/subject/2086541/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4987615791</guid>
-      <pubDate>Thu, 12 Nov 2026 19:44:56 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">想看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/2086541/" title="官能教室 愛のテクニック"&gt;
-    &lt;img alt="官能教室 愛のテクニック" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2879694080.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过忍者神龟</title>
-      <link>https://movie.douban.com/subject/1418187/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4983489472</guid>
-      <pubDate>Sat, 07 Nov 2026 08:09:19 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/1418187/" title="TMNT"&gt;
-    &lt;img alt="TMNT" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2199290432.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 较差&lt;/p&gt;
     &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
     </item>
   </channel>
