@@ -6,8 +6,81 @@
     <description>豆瓣公开 RSS 的增量归档：仅收录启用之后的条目，去重后保留最近若干条。</description>
     <language>zh-CN</language>
     <ttl>20</ttl>
-    <lastBuildDate>Sun, 06 Dec 2026 11:27:56 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:33:34 +0800</lastBuildDate>
     <atom:link href="https://sachikoakina.github.io/douban-relay/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>想看阿凡达5：追寻爱娃</title>
+      <link>https://movie.douban.com/subject/26772465/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5006881210</guid>
+      <pubDate>Sun, 06 Dec 2026 13:28:35 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/26772465/" title="Avatar: The Quest for Eywa"&gt;
+    &lt;img alt="Avatar: The Quest for Eywa" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2928568184.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看阿凡达4：图鲲骑士</title>
+      <link>https://movie.douban.com/subject/24889963/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5006881150</guid>
+      <pubDate>Sun, 06 Dec 2026 13:28:30 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/24889963/" title="Avatar: The Tulkun Rider"&gt;
+    &lt;img alt="Avatar: The Tulkun Rider" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928568092.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过穿普拉达的女王2</title>
+      <link>https://movie.douban.com/subject/36956594/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4724869007</guid>
+      <pubDate>Sun, 06 Dec 2026 13:20:36 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/36956594/" title="The Devil Wears Prada 2"&gt;
+    &lt;img alt="The Devil Wears Prada 2" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2930952195.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过鹡鸰女神2</title>
+      <link>https://movie.douban.com/subject/4219799/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5006872963</guid>
+      <pubDate>Sun, 06 Dec 2026 13:18:03 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/4219799/" title="セキレイ～Pure Engagement～"&gt;
+    &lt;img alt="セキレイ～Pure Engagement～" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2920882182.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过鹡鸰女神 短篇OVA 第一次外出</title>
+      <link>https://movie.douban.com/subject/6073381/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5006872845</guid>
+      <pubDate>Sun, 06 Dec 2026 13:17:56 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/6073381/" title="セキレイ 短編OVA 初メテノオツカイ"&gt;
+    &lt;img alt="セキレイ 短編OVA 初メテノオツカイ" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2904582906.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
     <item>
       <title>看过鹡鸰女神</title>
       <link>https://movie.douban.com/subject/3337845/</link>
@@ -367,85 +440,6 @@
     &lt;img alt="私に天使が舞い降りた！" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2545778251.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;
         &lt;p&gt;推荐: 推荐&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过大理寺日志3</title>
-      <link>https://movie.douban.com/subject/36514822/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/4974987003</guid>
-      <pubDate>Sun, 29 Nov 2026 16:23:06 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/36514822/" title="大理寺日志3"&gt;
-    &lt;img alt="大理寺日志3" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936729244.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过名侦探柯南：高速公路的堕天使</title>
-      <link>https://movie.douban.com/subject/37332150/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5000779795</guid>
-      <pubDate>Sun, 29 Nov 2026 10:53:13 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/37332150/" title="名探偵コナン ハイウェイの堕天使"&gt;
-    &lt;img alt="名探偵コナン ハイウェイの堕天使" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931453638.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 较差&lt;/p&gt;
-        &lt;p&gt;备注: 白色警用摩托"天使"对黑色"路西法"，一白一黑互为镜像，命名方式挺直白的——毕竟路西法本来也是天使嘛。
-最膈应人的是研二和松田又被拉出来消遣。这俩人都死了多久了，还非要反复挖出来当催泪弹用。结尾横沟那个公主抱，松田生前输，死后还输，真的让人不适。既然写不好感情戏，要不就别硬加。
-从翻盖手机时代到现在小兰骑上了平衡车，也算跟着时代进步了吧，柯南宇宙终于更新了一下道具库。
-言归正传，这集剧场版剧情比较简单，犯人很好猜。毛利小五郎在M28刚高光了一把，这回又回去打酱油，连世良都沦为工具人。高潮彩虹大桥摩托撞直升机、柯南一脚踢穿舱门，真全靠"柯学"撑着，路人看了直接出戏。小兰又被带走、世良扛近身战、灰原做技术支援——这简直就是典型的剧场版公式，完全是不带脑子的套路往上套，能不能有点新意啊。&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过赛罗奥特曼宇宙跃升～集结吧！光之勇者们～</title>
-      <link>https://movie.douban.com/subject/38593097/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5000299627</guid>
-      <pubDate>Sat, 28 Nov 2026 20:06:54 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/38593097/" title="ウルトラマンゼロコスモライズ～集え！光の勇者たち～"&gt;
-    &lt;img alt="ウルトラマンゼロコスモライズ～集え！光の勇者たち～" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2934841355.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 很差&lt;/p&gt;
-        &lt;p&gt;备注: 玩具宣传片&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>在看学生会也有洞！</title>
-      <link>https://movie.douban.com/subject/37193332/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5000012646</guid>
-      <pubDate>Sat, 28 Nov 2026 14:20:48 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">在看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/37193332/" title="生徒会にも穴はある!"&gt;
-    &lt;img alt="生徒会にも穴はある!" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935222216.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过约定的梦幻岛 第二季</title>
-      <link>https://movie.douban.com/subject/33387151/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/3754385815</guid>
-      <pubDate>Thu, 26 Nov 2026 17:31:56 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/33387151/" title="約束のネバーランド Season 2"&gt;
-    &lt;img alt="約束のネバーランド Season 2" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2919211057.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 较差&lt;/p&gt;
     &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
     </item>
   </channel>

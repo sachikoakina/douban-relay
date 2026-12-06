@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "key": "5883971b7f1364fd4e1e",
+   "guid": "https://www.douban.com/people/201878529/interests/5006881210",
+   "cat": "movie",
+   "status": "想看",
+   "title": "想看阿凡达5：追寻爱娃",
+   "link": "https://movie.douban.com/subject/26772465/",
+   "published": "2026-12-06T05:28:35Z",
+   "updated": "2026-12-06T05:28:35Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/26772465/\" title=\"Avatar: The Quest for Eywa\">\n    <img alt=\"Avatar: The Quest for Eywa\" src=\"https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2928568184.jpg\" /></a></td>\n    <td>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "af3f43a3dcb9d1005061",
+   "guid": "https://www.douban.com/people/201878529/interests/5006881150",
+   "cat": "movie",
+   "status": "想看",
+   "title": "想看阿凡达4：图鲲骑士",
+   "link": "https://movie.douban.com/subject/24889963/",
+   "published": "2026-12-06T05:28:30Z",
+   "updated": "2026-12-06T05:28:30Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/24889963/\" title=\"Avatar: The Tulkun Rider\">\n    <img alt=\"Avatar: The Tulkun Rider\" src=\"https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928568092.jpg\" /></a></td>\n    <td>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "14071601fa5b28bdc840",
+   "guid": "https://www.douban.com/people/201878529/interests/4724869007",
+   "cat": "movie",
+   "status": "看过",
+   "title": "看过穿普拉达的女王2",
+   "link": "https://movie.douban.com/subject/36956594/",
+   "published": "2026-12-06T05:20:36Z",
+   "updated": "2026-12-06T05:20:36Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/36956594/\" title=\"The Devil Wears Prada 2\">\n    <img alt=\"The Devil Wears Prada 2\" src=\"https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2930952195.jpg\" /></a></td>\n    <td>\n        <p>推荐: 还行</p>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "f3cff373790268a4dd41",
+   "guid": "https://www.douban.com/people/201878529/interests/5006872963",
+   "cat": "movie",
+   "status": "看过",
+   "title": "看过鹡鸰女神2",
+   "link": "https://movie.douban.com/subject/4219799/",
+   "published": "2026-12-06T05:18:03Z",
+   "updated": "2026-12-06T05:18:03Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/4219799/\" title=\"セキレイ～Pure Engagement～\">\n    <img alt=\"セキレイ～Pure Engagement～\" src=\"https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2920882182.jpg\" /></a></td>\n    <td>\n        <p>推荐: 还行</p>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "651d93612aa89328f13d",
+   "guid": "https://www.douban.com/people/201878529/interests/5006872845",
+   "cat": "movie",
+   "status": "看过",
+   "title": "看过鹡鸰女神 短篇OVA 第一次外出",
+   "link": "https://movie.douban.com/subject/6073381/",
+   "published": "2026-12-06T05:17:56Z",
+   "updated": "2026-12-06T05:17:56Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/6073381/\" title=\"セキレイ 短編OVA 初メテノオツカイ\">\n    <img alt=\"セキレイ 短編OVA 初メテノオツカイ\" src=\"https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2904582906.jpg\" /></a></td>\n    <td>\n        <p>推荐: 还行</p>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
    "key": "5bee81a21ed522a1b37f",
    "guid": "https://www.douban.com/people/201878529/interests/5006777705",
    "cat": "movie",
