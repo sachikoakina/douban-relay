@@ -6,8 +6,23 @@
     <description>豆瓣公开 RSS 的增量归档：仅收录启用之后的条目，去重后保留最近若干条。</description>
     <language>zh-CN</language>
     <ttl>20</ttl>
-    <lastBuildDate>Sat, 05 Dec 2026 13:59:21 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:27:56 +0800</lastBuildDate>
     <atom:link href="https://sachikoakina.github.io/douban-relay/rss-30.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>看过鹡鸰女神</title>
+      <link>https://movie.douban.com/subject/3337845/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5006777705</guid>
+      <pubDate>Sun, 06 Dec 2026 11:03:48 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/3337845/" title="セキレイ"&gt;
+    &lt;img alt="セキレイ" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2902933478.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
     <item>
       <title>看过名侦探柯南：30号杀人事件</title>
       <link>https://movie.douban.com/subject/38187737/</link>
@@ -431,20 +446,6 @@
     &lt;img alt="約束のネバーランド Season 2" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2919211057.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;
         &lt;p&gt;推荐: 较差&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>在看致不灭的你 第三季</title>
-      <link>https://movie.douban.com/subject/36309067/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/3754189381</guid>
-      <pubDate>Mon, 23 Nov 2026 22:21:16 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">在看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/36309067/" title="不滅のあなたへ Season 3"&gt;
-    &lt;img alt="不滅のあなたへ Season 3" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2920467312.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
     &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
     </item>
   </channel>

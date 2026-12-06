@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "key": "5bee81a21ed522a1b37f",
+   "guid": "https://www.douban.com/people/201878529/interests/5006777705",
+   "cat": "movie",
+   "status": "看过",
+   "title": "看过鹡鸰女神",
+   "link": "https://movie.douban.com/subject/3337845/",
+   "published": "2026-12-06T03:03:48Z",
+   "updated": "2026-12-06T03:03:48Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/3337845/\" title=\"セキレイ\">\n    <img alt=\"セキレイ\" src=\"https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2902933478.jpg\" /></a></td>\n    <td>\n        <p>推荐: 还行</p>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
    "key": "ad08f8bdeee09a46e76e",
    "guid": "https://www.douban.com/people/201878529/interests/5005898015",
    "cat": "movie",
