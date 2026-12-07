@@ -6,8 +6,92 @@
     <description>豆瓣公开 RSS 的增量归档：仅收录启用之后的条目，去重后保留最近若干条。</description>
     <language>zh-CN</language>
     <ttl>20</ttl>
-    <lastBuildDate>Mon, 07 Dec 2026 04:53:17 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:40:08 +0800</lastBuildDate>
     <atom:link href="https://sachikoakina.github.io/douban-relay/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>想看乱</title>
+      <link>https://movie.douban.com/subject/1296196/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5008143874</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:24 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/1296196/" title="乱"&gt;
+    &lt;img alt="乱" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2556724149.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看无双</title>
+      <link>https://movie.douban.com/subject/26425063/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5008143821</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:21 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/26425063/" title="無雙"&gt;
+    &lt;img alt="無雙" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2535260806.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看三峡好人</title>
+      <link>https://movie.douban.com/subject/1872133/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5008143603</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:04 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/1872133/" title="三峡好人"&gt;
+    &lt;img alt="三峡好人" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p520162740.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看行骗天下JP：运势篇</title>
+      <link>https://movie.douban.com/subject/30476406/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5008143538</guid>
+      <pubDate>Mon, 07 Dec 2026 14:59:58 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30476406/" title="コンフィデンスマンJP 運勢編"&gt;
+    &lt;img alt="コンフィデンスマンJP 運勢編" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2618658220.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>在看行骗天下JP</title>
+      <link>https://movie.douban.com/subject/27605548/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5008143383</guid>
+      <pubDate>Mon, 07 Dec 2026 14:59:46 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">在看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/27605548/" title="コンフィデンスマンJP"&gt;
+    &lt;img alt="コンフィデンスマンJP" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2518837167.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看行骗天下JP：浪漫篇</title>
+      <link>https://movie.douban.com/subject/30241102/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5008142984</guid>
+      <pubDate>Mon, 07 Dec 2026 14:59:12 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30241102/" title="コンフィデンスマンJP"&gt;
+    &lt;img alt="コンフィデンスマンJP" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2549891899.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
     <item>
       <title>看过女武神的餐桌 第二季</title>
       <link>https://movie.douban.com/subject/35118995/</link>
@@ -353,94 +437,6 @@
     &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/25798217/" title="ハイスコアガール"&gt;
     &lt;img alt="ハイスコアガール" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2517144670.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过黄金小子</title>
-      <link>https://movie.douban.com/subject/1971681/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/2913586197</guid>
-      <pubDate>Wed, 02 Dec 2026 14:39:38 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/1971681/" title="GOLDEN BOY ゴールデンボーイ さすらいのお勉強野郎"&gt;
-    &lt;img alt="GOLDEN BOY ゴールデンボーイ さすらいのお勉強野郎" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2157884715.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 力荐&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过宝石之国</title>
-      <link>https://movie.douban.com/subject/27047873/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5002756305</guid>
-      <pubDate>Tue, 01 Dec 2026 14:38:57 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/27047873/" title="宝石の国"&gt;
-    &lt;img alt="宝石の国" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2502431787.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 力荐&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>想看疯狂约会美丽都</title>
-      <link>https://movie.douban.com/subject/1291565/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5002589574</guid>
-      <pubDate>Tue, 01 Dec 2026 11:15:27 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">想看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/1291565/" title="Les triplettes de Belleville"&gt;
-    &lt;img alt="Les triplettes de Belleville" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2333703827.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过天使降临到了我身边！ OVA</title>
-      <link>https://movie.douban.com/subject/33438459/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5001816936</guid>
-      <pubDate>Mon, 30 Nov 2026 14:14:21 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/33438459/" title="私に天使が舞い降りた！ OVA"&gt;
-    &lt;img alt="私に天使が舞い降りた！ OVA" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2557661091.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>想看悠哉日常大王 OAD3：努力参加了社团活动</title>
-      <link>https://movie.douban.com/subject/35633545/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5001816619</guid>
-      <pubDate>Mon, 30 Nov 2026 14:13:52 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">想看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/35633545/" title="のんのんびより のんすとっぷ OAD"&gt;
-    &lt;img alt="のんのんびより のんすとっぷ OAD" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2873791112.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过天使降临到我身边：珍贵的朋友</title>
-      <link>https://movie.douban.com/subject/35265438/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5001680243</guid>
-      <pubDate>Mon, 30 Nov 2026 10:15:59 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/35265438/" title="私に天使が舞い降りた！プレシャス・フレンズ"&gt;
-    &lt;img alt="私に天使が舞い降りた！プレシャス・フレンズ" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2874423776.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
     &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
     </item>
   </channel>
