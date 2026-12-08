@@ -6,8 +6,78 @@
     <description>豆瓣公开 RSS 的增量归档：仅收录启用之后的条目，去重后保留最近若干条。</description>
     <language>zh-CN</language>
     <ttl>20</ttl>
-    <lastBuildDate>Mon, 07 Dec 2026 19:40:08 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:33:20 +0800</lastBuildDate>
     <atom:link href="https://sachikoakina.github.io/douban-relay/rss-15.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>想看四渡赤水</title>
+      <link>https://movie.douban.com/subject/1305103/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5008987208</guid>
+      <pubDate>Tue, 08 Dec 2026 15:24:13 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/1305103/" title="四渡赤水"&gt;
+    &lt;img alt="四渡赤水" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2529754358.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看壮志凌云2：独行侠</title>
+      <link>https://movie.douban.com/subject/6893932/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5008987170</guid>
+      <pubDate>Tue, 08 Dec 2026 15:24:09 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/6893932/" title="Top Gun: Maverick"&gt;
+    &lt;img alt="Top Gun: Maverick" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2870610648.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看吹响悠风号剧场版：誓言的终章</title>
+      <link>https://movie.douban.com/subject/27062638/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5008986919</guid>
+      <pubDate>Tue, 08 Dec 2026 15:23:42 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/27062638/" title="劇場版 響け！ユーフォニアム～誓いのフィナーレ～"&gt;
+    &lt;img alt="劇場版 響け！ユーフォニアム～誓いのフィナーレ～" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2590346161.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看首尔之春</title>
+      <link>https://movie.douban.com/subject/35712804/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5008986890</guid>
+      <pubDate>Tue, 08 Dec 2026 15:23:39 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/35712804/" title="서울의 봄"&gt;
+    &lt;img alt="서울의 봄" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2905141611.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>想看泥面人</title>
+      <link>https://movie.douban.com/subject/37154591/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5008982422</guid>
+      <pubDate>Tue, 08 Dec 2026 15:15:55 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">想看</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/37154591/" title="Clayface"&gt;
+    &lt;img alt="Clayface" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937582871.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
     <item>
       <title>想看乱</title>
       <link>https://movie.douban.com/subject/1296196/</link>
@@ -147,81 +217,6 @@
       <description>&lt;table&gt;&lt;tr&gt;
     &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/36956594/" title="The Devil Wears Prada 2"&gt;
     &lt;img alt="The Devil Wears Prada 2" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2930952195.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过鹡鸰女神2</title>
-      <link>https://movie.douban.com/subject/4219799/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5006872963</guid>
-      <pubDate>Sun, 06 Dec 2026 13:18:03 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/4219799/" title="セキレイ～Pure Engagement～"&gt;
-    &lt;img alt="セキレイ～Pure Engagement～" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2920882182.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过鹡鸰女神 短篇OVA 第一次外出</title>
-      <link>https://movie.douban.com/subject/6073381/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5006872845</guid>
-      <pubDate>Sun, 06 Dec 2026 13:17:56 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/6073381/" title="セキレイ 短編OVA 初メテノオツカイ"&gt;
-    &lt;img alt="セキレイ 短編OVA 初メテノオツカイ" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2904582906.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过鹡鸰女神</title>
-      <link>https://movie.douban.com/subject/3337845/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5006777705</guid>
-      <pubDate>Sun, 06 Dec 2026 11:03:48 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/3337845/" title="セキレイ"&gt;
-    &lt;img alt="セキレイ" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2902933478.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过名侦探柯南：30号杀人事件</title>
-      <link>https://movie.douban.com/subject/38187737/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005898015</guid>
-      <pubDate>Sat, 05 Dec 2026 11:44:40 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/38187737/" title="名探偵コナン 30号殺人事件"&gt;
-    &lt;img alt="名探偵コナン 30号殺人事件" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935545017.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过汤摇庄的幽奈同学 OAD</title>
-      <link>https://movie.douban.com/subject/30267320/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5005875272</guid>
-      <pubDate>Sat, 05 Dec 2026 11:04:53 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30267320/" title="ゆらぎ荘の幽奈さん OAD"&gt;
-    &lt;img alt="ゆらぎ荘の幽奈さん OAD" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2527477383.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;
         &lt;p&gt;推荐: 还行&lt;/p&gt;
     &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>

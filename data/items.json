@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "key": "6135ba713eb56bbdda45",
+   "guid": "https://www.douban.com/people/201878529/interests/5008987208",
+   "cat": "movie",
+   "status": "想看",
+   "title": "想看四渡赤水",
+   "link": "https://movie.douban.com/subject/1305103/",
+   "published": "2026-12-08T07:24:13Z",
+   "updated": "2026-12-08T07:24:13Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/1305103/\" title=\"四渡赤水\">\n    <img alt=\"四渡赤水\" src=\"https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2529754358.jpg\" /></a></td>\n    <td>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "61c732a1534cd4425ed1",
+   "guid": "https://www.douban.com/people/201878529/interests/5008987170",
+   "cat": "movie",
+   "status": "想看",
+   "title": "想看壮志凌云2：独行侠",
+   "link": "https://movie.douban.com/subject/6893932/",
+   "published": "2026-12-08T07:24:09Z",
+   "updated": "2026-12-08T07:24:09Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/6893932/\" title=\"Top Gun: Maverick\">\n    <img alt=\"Top Gun: Maverick\" src=\"https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2870610648.jpg\" /></a></td>\n    <td>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "4a038af65ee04c99e5d6",
+   "guid": "https://www.douban.com/people/201878529/interests/5008986919",
+   "cat": "movie",
+   "status": "想看",
+   "title": "想看吹响悠风号剧场版：誓言的终章",
+   "link": "https://movie.douban.com/subject/27062638/",
+   "published": "2026-12-08T07:23:42Z",
+   "updated": "2026-12-08T07:23:42Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/27062638/\" title=\"劇場版 響け！ユーフォニアム～誓いのフィナーレ～\">\n    <img alt=\"劇場版 響け！ユーフォニアム～誓いのフィナーレ～\" src=\"https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2590346161.jpg\" /></a></td>\n    <td>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "347d0b39410689ca0fd0",
+   "guid": "https://www.douban.com/people/201878529/interests/5008986890",
+   "cat": "movie",
+   "status": "想看",
+   "title": "想看首尔之春",
+   "link": "https://movie.douban.com/subject/35712804/",
+   "published": "2026-12-08T07:23:39Z",
+   "updated": "2026-12-08T07:23:39Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/35712804/\" title=\"서울의 봄\">\n    <img alt=\"서울의 봄\" src=\"https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2905141611.jpg\" /></a></td>\n    <td>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
+   "key": "b208444d8488258d4a00",
+   "guid": "https://www.douban.com/people/201878529/interests/5008982422",
+   "cat": "movie",
+   "status": "想看",
+   "title": "想看泥面人",
+   "link": "https://movie.douban.com/subject/37154591/",
+   "published": "2026-12-08T07:15:55Z",
+   "updated": "2026-12-08T07:15:55Z",
+   "summary": "<table><tr>\n    <td width=\"80px\"><a href=\"https://movie.douban.com/subject/37154591/\" title=\"Clayface\">\n    <img alt=\"Clayface\" src=\"https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937582871.jpg\" /></a></td>\n    <td>\n    </td></tr></table>",
+   "author": "琴弦月初"
+  },
+  {
    "key": "a9c16d5441ebc870d12e",
    "guid": "https://www.douban.com/people/201878529/interests/5008143874",
    "cat": "movie",
