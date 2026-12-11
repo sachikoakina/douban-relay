@@ -6,8 +6,43 @@
     <description>豆瓣公开 RSS 的增量归档：仅收录启用之后的条目，去重后保留最近若干条。</description>
     <language>zh-CN</language>
     <ttl>20</ttl>
-    <lastBuildDate>Fri, 11 Dec 2026 12:02:25 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:58:25 +0800</lastBuildDate>
     <atom:link href="https://sachikoakina.github.io/douban-relay/rss-15.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>看过精灵宝可梦：皮卡丘的探险队</title>
+      <link>https://movie.douban.com/subject/5359937/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5011565200</guid>
+      <pubDate>Fri, 11 Dec 2026 20:54:59 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/5359937/" title="ピカチュウたんけんたい"&gt;
+    &lt;img alt="ピカチュウたんけんたい" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2529937615.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 推荐&lt;/p&gt;
+        &lt;p&gt;备注: 《洛奇亚爆诞》同场放的短片，画质颜色温吞、线条软，没有后来数字作画的锐利感。大伙掉进地鼠洞，落到一座没人知道的宝可梦山谷，先撞上电击怪差点放电，皮卡丘嘀咕两句就化敌为友；芭瓢虫列队跳舞迎客，皮皮在洞里乱敲节拍，卡比兽只是蹲在风口挡雨的老邻居。蛋蛋一家在树洞里围着窝，波克比滚进去就被顺势圈进中间护着，后来发现少了一颗蛋，大家二话不说帮着找。
+但全片真正的高光是暴风雨压下来那一刻。天色骤暗，蛋巢就在风口上。皮卡丘第一个冲上去放电撑出光墙，杰尼龟、妙蛙种子用水枪和藤鞭，电击怪站到侧翼帮忙导电，连卡比兽都挪过去用身子堵住缺口。没有谁指挥，一群小家伙自然而然凑到一起，把蛋巢围在中间。
+只有宝可梦们互相帮忙的纯真友情，让人觉得又可爱又感动。&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>看过精灵宝可梦：皮卡丘的冬季假期1999</title>
+      <link>https://movie.douban.com/subject/5084998/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5011530134</guid>
+      <pubDate>Fri, 11 Dec 2026 20:12:57 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/5084998/" title="ピカチュウのふゆやすみ"&gt;
+    &lt;img alt="ピカチュウのふゆやすみ" src="https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2553831804.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 推荐&lt;/p&gt;
+        &lt;p&gt;备注: 第一段《圣诞夜》：小智出门买蛋糕，把皮卡丘他们留在家。宝可梦们一玩就失控，妙蛙种子和杰尼龟抢点心，六尾卡进圣诞袜，圣诞树直接被弄倒，灯也灭了。皮卡丘一个人压不住场，气到放出十万伏特；黑暗里大家反而冷静下来，一起把屋子收拾回去，等小智回来时树又亮了——电是皮卡丘自己顶上去的。
+第二段《袋兽游戏》：雪地里波克比遇到袋兽母子，袋兽宝宝从怕生到加入打雪仗，又发现雪橇；皮卡丘跳上去没刹住，前面是湖，袋兽妈妈横身拦住，顺手变成小型游乐场。结尾就是母子告别、训练家和宝可梦重逢。&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
     <item>
       <title>看过精灵宝可梦：皮卡丘的暑假</title>
       <link>https://movie.douban.com/subject/6788329/</link>
@@ -201,34 +236,6 @@
       <description>&lt;table&gt;&lt;tr&gt;
     &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30476406/" title="コンフィデンスマンJP 運勢編"&gt;
     &lt;img alt="コンフィデンスマンJP 運勢編" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2618658220.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>在看行骗天下JP</title>
-      <link>https://movie.douban.com/subject/27605548/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5008143383</guid>
-      <pubDate>Mon, 07 Dec 2026 14:59:46 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">在看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/27605548/" title="コンフィデンスマンJP"&gt;
-    &lt;img alt="コンフィデンスマンJP" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2518837167.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>想看行骗天下JP：浪漫篇</title>
-      <link>https://movie.douban.com/subject/30241102/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5008142984</guid>
-      <pubDate>Mon, 07 Dec 2026 14:59:12 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">想看</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30241102/" title="コンフィデンスマンJP"&gt;
-    &lt;img alt="コンフィデンスマンJP" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2549891899.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;
     &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
     </item>
