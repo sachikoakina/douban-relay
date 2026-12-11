@@ -6,8 +6,24 @@
     <description>豆瓣公开 RSS 的增量归档：仅收录启用之后的条目，去重后保留最近若干条。</description>
     <language>zh-CN</language>
     <ttl>20</ttl>
-    <lastBuildDate>Thu, 10 Dec 2026 06:30:18 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:02:25 +0800</lastBuildDate>
     <atom:link href="https://sachikoakina.github.io/douban-relay/rss-15.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>看过精灵宝可梦：皮卡丘的暑假</title>
+      <link>https://movie.douban.com/subject/6788329/</link>
+      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5010986788</guid>
+      <pubDate>Thu, 10 Dec 2026 22:36:58 +0800</pubDate>
+      <category>movie</category>
+      <dc:creator>琴弦月初</dc:creator>
+      <category domain="douban:status">看过</category>
+      <description>&lt;table&gt;&lt;tr&gt;
+    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/6788329/" title="ピカチュウのなつやすみ"&gt;
+    &lt;img alt="ピカチュウのなつやすみ" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2553834159.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;
+        &lt;p&gt;推荐: 还行&lt;/p&gt;
+        &lt;p&gt;备注: 1998年《超梦的逆袭》映前短片，皮卡丘、波克比他们在游乐场玩得好好的，雷丘、玛力露一队吵吵闹闹冲进来，把刚睡着的波克比吵醒，两边当场较上劲，泳池竞速、电颊对电颊满场乱窜。皮卡丘追雷丘时踩到午睡的喷火龙尾巴，喷火龙暴怒追人，自己一头卡进水泥管拔不出来，哭得稀里哗啦。最后皮卡丘反过来劝雷丘一伙一起救人，连不肯帮忙的可拉可拉也加入，大家拽绳子把喷火龙拉出来。正片没有小智一行人，总结来说就是宝可梦广场的暑假大乱斗。&lt;/p&gt;
+    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+    </item>
     <item>
       <title>看过精灵宝可梦：护林员与沧海的王子玛纳霏</title>
       <link>https://movie.douban.com/subject/3735687/</link>
@@ -214,22 +230,6 @@
     &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/30241102/" title="コンフィデンスマンJP"&gt;
     &lt;img alt="コンフィデンスマンJP" src="https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2549891899.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;
-    &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>看过女武神的餐桌 第二季</title>
-      <link>https://movie.douban.com/subject/35118995/</link>
-      <guid isPermaLink="false">https://www.douban.com/people/201878529/interests/5007645939</guid>
-      <pubDate>Sun, 06 Dec 2026 23:25:10 +0800</pubDate>
-      <category>movie</category>
-      <dc:creator>琴弦月初</dc:creator>
-      <category domain="douban:status">看过</category>
-      <description>&lt;table&gt;&lt;tr&gt;
-    &lt;td width="80px"&gt;&lt;a href="https://movie.douban.com/subject/35118995/" title="女武神的餐桌 第二季"&gt;
-    &lt;img alt="女武神的餐桌 第二季" src="https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2614086631.jpg" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;
-        &lt;p&gt;推荐: 还行&lt;/p&gt;
-        &lt;p&gt;备注: 为世界上所有的美好而战，穿插的食物介绍还行，比较喜欢第7集的仙人，风格不错。&lt;/p&gt;
     &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
     </item>
   </channel>
